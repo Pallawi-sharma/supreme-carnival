@@ -1,3 +1,10 @@
+---
+author: Pallawi, Niraj, Vasudha
+title: postman 
+tags: self learning, postman, project, documentation.
+description: postman technique
+---
+
 ## 21 Aug 2025 - Discussion 
 
 * Modules
